@@ -3,3 +3,4 @@ selenium
 webdriver-manager
 python-dotenv
 gunicorn    # for production WSGI server
+requests #twitterapi dependent
